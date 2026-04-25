@@ -133,7 +133,7 @@ The interactive dashboard is hosted on Tableau Public. It contains six linked pa
 
 Two persistent global filters apply to all six pages: a Top N parameter slider (5, 10, 15) and a brand multi-select dropdown.
 
-**Tableau Public link:** *(paste link here when published)*
+**Tableau Public link:** https://public.tableau.com/app/profile/ladityarsa.ilyankusuma.imawan/viz/final_project_17769800496090/DashboardOverview
 
 ---
 
